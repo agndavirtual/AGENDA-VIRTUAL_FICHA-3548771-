@@ -53,7 +53,7 @@
 <div id="title-sect">
 <h1>mydb<br> Data Dictionay</h1>
 <p>
-<em>2026-11-15</em>
+<em>2026-12-01</em>
 </p>
 <p class="proj-desc">
 <em></em>
@@ -61,20 +61,19 @@
 </div>
 <h2>Alphabetic Index</h2>
 <ul>
-<li><a href='#Anuncio'>Anuncio</a></li>
+<li><a href='#Asignaciones'>Asignaciones</a></li>
 <li><a href='#Asistencia'>Asistencia</a></li>
-<li><a href='#Calificacion'>Calificacion</a></li>
-<li><a href='#Curso'>Curso</a></li>
-<li><a href='#Entregable'>Entregable</a></li>
-<li><a href='#Estudiante'>Estudiante</a></li>
-<li><a href='#Estudiante_curso'>Estudiante_curso</a></li>
-<li><a href='#Mensaje'>Mensaje</a></li>
-<li><a href='#Profesor'>Profesor</a></li>
+<li><a href='#Calendario'>Calendario</a></li>
+<li><a href='#Calificaciones'>Calificaciones</a></li>
+<li><a href='#Cursos'>Cursos</a></li>
+<li><a href='#Mensajes'>Mensajes</a></li>
+<li><a href='#Publicaciones'>Publicaciones</a></li>
+<li><a href='#Roles'>Roles</a></li>
+<li><a href='#Tareas'>Tareas</a></li>
 <li><a href='#Usuario'>Usuario</a></li>
-<li><a href='#administrador'>administrador</a></li>
 </ul>
-<table id='Anuncio'>
-<caption>Anuncio</caption>
+<table id='Asignaciones'>
+<caption>Asignaciones</caption>
 <tr><td colspan='11'></td></tr>
 <tr>
     <th>Column name</th>
@@ -90,7 +89,7 @@
     <th>Comment</th>
 </tr>
 <tr>
-    <td>id_Anuncio</td>
+    <td>id_Asignaciones</td>
     <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -100,101 +99,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada anuncio publicado dentro del sistema. Permite diferenciar y gestionar cada publicacion.</td>
+    <td>Identificador unico que permite reconocer cada asignacion registrada en el sistema.</td>
 </tr>
 <tr>
-    <td>Titulo</td>
-    <td>VARCHAR(45)</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Almacena el titulo principal del anuncio, permitiendo que los usuarios identifiquen rapidamente el tema de la publicacion.</td>
-</tr>
-<tr>
-    <td>Descripcion</td>
-    <td>TEXT(100)</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Guarda el contenido o la informacion detallada que se desea comunicar mediante el anuncio.</td>
-</tr>
-<tr>
-    <td>Fecha_envio</td>
-    <td>DATE</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Registra la fecha en la que el anuncio fue enviado o publicado en el sistema.</td>
-</tr>
-<tr>
-    <td>Fecha_inicio</td>
-    <td>DATE</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Almacena la fecha desde la cual comienza la actividad, evento o informacion relacionada con el anuncio.</td>
-</tr>
-<tr>
-    <td>Hora_inicio</td>
-    <td>TIME</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Guarda la hora programada para el inicio de la actividad o evento indicado en el anuncio.</td>
-</tr>
-<tr>
-    <td>Fecha_fin</td>
-    <td>DATE</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Registra la fecha en la que finaliza la actividad o evento relacionado con el anuncio.</td>
-</tr>
-<tr>
-    <td>Hora_fin</td>
-    <td>TIME</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Almacena la hora en la que termina la actividad o evento informado en el anuncio.</td>
-</tr>
-<tr>
-    <td>Usuario_ID_Usuario</td>
+    <td>id_Usuario</td>
     <td>INT(11)</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -204,10 +112,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al usuario que crea, publica o se encuentra relacionado con el anuncio.</td>
+    <td>Identifica al usuario que se encuentra vinculado al curso mediante la asignacion.</td>
 </tr>
 <tr>
-    <td>Curso_Id_curso</td>
+    <td>id_curso</td>
     <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -217,7 +125,7 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica el curso al que esta dirigido o relacionado el anuncio, permitiendo mostrar la informacion a los estudiantes correspondientes.</td>
+    <td>	Identifica el curso al que se encuentra asociado el usuario correspondiente.</td>
 </tr>
 <table id='Asistencia'>
 <caption>Asistencia</caption>
@@ -246,25 +154,38 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico de cada registro de asistencia realizado dentro del sistema.</td>
+    <td>Identificador unico que permite diferenciar cada registro de asistencia realizado.</td>
 </tr>
 <tr>
     <td>Fecha</td>
     <td>DATE</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena la fecha en la que se realiza el registro de asistencia del estudiante.</td>
+    <td>Almacena el dia en el que se registra la asistencia del estudiante.</td>
 </tr>
 <tr>
     <td>Estado_asistencia</td>
     <td>TINYINT</td>
     <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Indica si el estudiante asistio, presento una ausencia o tuvo alguna novedad en la clase.</td>
+</tr>
+<tr>
+    <td>Observacion</td>
+    <td>VARCHAR(255)</td>
+    <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
@@ -272,10 +193,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Indica la condicion de asistencia del estudiante en la fecha registrada, permitiendo saber si asistio o no a la actividad.</td>
+    <td>Permite registrar comentarios adicionales relacionados con la asistencia del estudiante.</td>
 </tr>
 <tr>
-    <td>Profesor_ID_Profesor</td>
+    <td>id_Alumno</td>
     <td>INT(11)</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -285,23 +206,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al profesor responsable de registrar o gestionar la asistencia.</td>
+    <td>Identifica al estudiante al que corresponde el registro de asistencia.</td>
 </tr>
 <tr>
-    <td>Estudiante_ID_Estudiante</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Identifica al estudiante al que pertenece el registro de asistencia.</td>
-</tr>
-<tr>
-    <td>Curso_Id_curso</td>
+    <td>id_docente</td>
     <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -311,10 +219,156 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Relaciona el registro de asistencia con el curso en el que se realizo.</td>
+    <td>Identifica al docente encargado de registrar la asistencia de los estudiantes.</td>
 </tr>
-<table id='Calificacion'>
-<caption>Calificacion</caption>
+<tr>
+    <td>id_curso</td>
+    <td>INT</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identifica el curso en el que se esta registrando la asistencia.</td>
+</tr>
+<table id='Calendario'>
+<caption>Calendario</caption>
+<tr><td colspan='11'></td></tr>
+<tr>
+    <th>Column name</th>
+    <th>DataType</th>
+    <th><abbr title='Primary Key'>PK</abbr></th>
+    <th><abbr title='Not Null'>NN</abbr></th>
+    <th><abbr title='Unique'>UQ</abbr></th>
+    <th><abbr title='Binary'>BIN</abbr></th>
+    <th><abbr title='Unsigned'>UN</abbr></th>
+    <th><abbr title='Zero Fill'>ZF</abbr></th>
+    <th><abbr title='Auto Increment'>AI</abbr></th>
+    <th>Default</th>
+    <th>Comment</th>
+</tr>
+<tr>
+    <td>id_Evento</td>
+    <td>INT</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identificador unico que permite reconocer cada evento registrado en el calendario.</td>
+</tr>
+<tr>
+    <td>Titulo</td>
+    <td>VARCHAR(45)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Almacena el nombre con el que se identifica el evento o actividad programada.</td>
+</tr>
+<tr>
+    <td>descripcion</td>
+    <td>VARCHAR(255)</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Contiene informacion adicional sobre el evento, incluyendo sus detalles y caracteristicas.</td>
+</tr>
+<tr>
+    <td>Tipo_evento</td>
+    <td>VARCHAR(50)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Indica la categoria a la que pertenece el evento, como reunion, actividad o celebracion.</td>
+</tr>
+<tr>
+    <td>fecha_evento</td>
+    <td>DATE</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>	Registra la fecha en la que esta programado el evento dentro del calendario.</td>
+</tr>
+<tr>
+    <td>fecha_inicio</td>
+    <td>DATETIME(1)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Indica la fecha y hora establecida para el comienzo del evento.</td>
+</tr>
+<tr>
+    <td>fecha_fin</td>
+    <td>DATETIME(1)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Almacena la fecha y hora en la que se tiene previsto finalizar el evento.</td>
+</tr>
+<tr>
+    <td>publico</td>
+    <td>TINYINT</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Indica si el evento puede ser visualizado por todos los usuarios o si tiene acceso restringido.</td>
+</tr>
+<tr>
+    <td>id_Usuario</td>
+    <td>INT(11)</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identifica al usuario responsable de registrar o crear el evento en el calendario.</td>
+</tr>
+<table id='Calificaciones'>
+<caption>Calificaciones</caption>
 <tr><td colspan='11'></td></tr>
 <tr>
     <th>Column name</th>
@@ -340,49 +394,62 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada calificacion registrada dentro del sistema.</td>
+    <td>Identificador unico que permite diferenciar cada registro de calificacion almacenado.</td>
 </tr>
 <tr>
-    <td>Nota</td>
-    <td>DECIMAL</td>
+    <td>Concepto</td>
+    <td>VARCHAR(100)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena el valor numerico obtenido por el estudiante en una actividad, trabajo o proceso de evaluacion.</td>
+    <td>Contiene el nombre o tema de la actividad academica que esta siendo evaluada.</td>
+</tr>
+<tr>
+    <td>Nota</td>
+    <td>DECIMAL(4,2)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Almacena el valor numerico obtenido por el estudiante en la evaluacion correspondiente.</td>
 </tr>
 <tr>
     <td>Observacion</td>
     <td>VARCHAR(255)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Guarda comentarios, recomendaciones o informacion adicional relacionada con la calificacion obtenida.</td>
+    <td>Permite registrar comentarios del docente sobre el desempeño o resultado academico del estudiante.</td>
 </tr>
 <tr>
-    <td>Fecha_calificacion</td>
+    <td>Fecha_registro</td>
     <td>DATE</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Registra la fecha en la que el profesor realizo o publico la calificacion.</td>
+    <td>Indica la fecha en la que se registro la calificacion dentro del sistema.</td>
 </tr>
 <tr>
-    <td>Profesor_ID_Profesor</td>
+    <td>id_Alumno</td>
     <td>INT(11)</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -392,10 +459,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al profesor que registra o asigna la calificacion correspondiente.</td>
+    <td>Identifica al estudiante que recibe la calificacion correspondiente.</td>
 </tr>
 <tr>
-    <td>Entregable_id_Entregable</td>
+    <td>id_docente</td>
     <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -405,11 +472,11 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica el entregable o actividad sobre la cual se realiza la calificacion.</td>
+    <td>Identifica al docente encargado de evaluar y registrar la nota del estudiante.</td>
 </tr>
 <tr>
-    <td>Estudiante_ID_Estudiante</td>
-    <td>INT(11)</td>
+    <td>id_curso</td>
+    <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
     <td>&nbsp;</td>
@@ -418,10 +485,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al estudiante que recibio la calificacion y permite relacionarla con su historial academico.</td>
+    <td>Identifica el curso al que pertenece la calificacion registrada.</td>
 </tr>
-<table id='Curso'>
-<caption>Curso</caption>
+<table id='Cursos'>
+<caption>Cursos</caption>
 <tr><td colspan='11'></td></tr>
 <tr>
     <th>Column name</th>
@@ -437,7 +504,7 @@
     <th>Comment</th>
 </tr>
 <tr>
-    <td>Id_curso</td>
+    <td>id_curso</td>
     <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -447,67 +514,25 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada curso registrado en el sistema. Permite diferenciar los cursos y relacionarlos con estudiantes, profesores, anuncios, asistencias y entregables.</td>
+    <td>Identificador unico que permite diferenciar cada curso registrado en el sistema y relacionarlo con otras tablas.</td>
 </tr>
 <tr>
-    <td>Descripcion</td>
+    <td>Nombre_curso</td>
     <td>VARCHAR(45)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena una descripcion o informacion que permite identificar y conocer las caracteristicas principales del curso.</td>
+    <td>Almacena el nombre asignado al curso para facilitar su identificacion dentro de la plataforma.</td>
 </tr>
 <tr>
     <td>Grado</td>
-    <td>VARCHAR(45)</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Guarda el grado academico al que pertenece el curso, permitiendo organizar a los estudiantes y cursos segun su nivel educativo.</td>
-</tr>
-<tr>
-    <td>Profesor_ID_Profesor</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Clave que identifica al profesor encargado del curso y establece la relacion entre el curso y la tabla Profesor.</td>
-</tr>
-<table id='Entregable'>
-<caption>Entregable</caption>
-<tr><td colspan='11'></td></tr>
-<tr>
-    <th>Column name</th>
-    <th>DataType</th>
-    <th><abbr title='Primary Key'>PK</abbr></th>
-    <th><abbr title='Not Null'>NN</abbr></th>
-    <th><abbr title='Unique'>UQ</abbr></th>
-    <th><abbr title='Binary'>BIN</abbr></th>
-    <th><abbr title='Unsigned'>UN</abbr></th>
-    <th><abbr title='Zero Fill'>ZF</abbr></th>
-    <th><abbr title='Auto Increment'>AI</abbr></th>
-    <th>Default</th>
-    <th>Comment</th>
-</tr>
-<tr>
-    <td>id_Entregable</td>
     <td>INT</td>
-    <td>&#10004;</td>
+    <td>&nbsp;</td>
     <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
@@ -515,90 +540,38 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada actividad, trabajo o entregable registrado en el sistema.</td>
+    <td>Indica el nivel academico al que pertenece el curso dentro de la institucion educativa.</td>
 </tr>
 <tr>
-    <td>Titulo</td>
+    <td>Grupo</td>
     <td>VARCHAR(45)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Almacena el nombre o titulo del trabajo que los estudiantes deben realizar o entregar.</td>
-</tr>
-<tr>
-    <td>Descripcion</td>
-    <td>TEXT(100)</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Guarda la informacion detallada sobre el entregable, incluyendo las indicaciones o caracteristicas que debe cumplir.</td>
+    <td></td>
 </tr>
 <tr>
-    <td>Fecha_publicacion</td>
-    <td>DATE</td>
+    <td>Jornada</td>
+    <td>VARCHAR(45)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Registra la fecha en la que el entregable fue publicado.</td>
+    <td>Especifica el horario en el que se desarrolla el curso, como mañana, tarde o noche.</td>
 </tr>
 <tr>
-    <td>Fecha_limite</td>
-    <td>DATE</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Almacena la fecha maxima establecida para realizar o presentar el entregable.</td>
-</tr>
-<tr>
-    <td>Hora_limite</td>
-    <td>TIME</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Registra la hora maxima hasta la cual los estudiantes pueden cumplir con la entrega de la actividad.</td>
-</tr>
-<tr>
-    <td>Estado_de_entrega</td>
+    <td>Estado</td>
     <td>TINYINT</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Indica el estado relacionado con la entrega del trabajo dentro del sistema.</td>
-</tr>
-<tr>
-    <td>Profesor_ID_Profesor</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
     <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
@@ -606,107 +579,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al profesor encargado de crear, publicar o gestionar el entregable.</td>
+    <td>	Indica si el curso se encuentra activo o inactivo dentro del sistema.</td>
 </tr>
-<tr>
-    <td>Curso_Id_curso</td>
-    <td>INT</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Relaciona el entregable con el curso al que pertenece, permitiendo asignarlo a los estudiantes correspondientes.</td>
-</tr>
-<table id='Estudiante'>
-<caption>Estudiante</caption>
-<tr><td colspan='11'></td></tr>
-<tr>
-    <th>Column name</th>
-    <th>DataType</th>
-    <th><abbr title='Primary Key'>PK</abbr></th>
-    <th><abbr title='Not Null'>NN</abbr></th>
-    <th><abbr title='Unique'>UQ</abbr></th>
-    <th><abbr title='Binary'>BIN</abbr></th>
-    <th><abbr title='Unsigned'>UN</abbr></th>
-    <th><abbr title='Zero Fill'>ZF</abbr></th>
-    <th><abbr title='Auto Increment'>AI</abbr></th>
-    <th>Default</th>
-    <th>Comment</th>
-</tr>
-<tr>
-    <td>ID_Estudiante</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Identificador unico asignado a cada estudiante. Permite diferenciar a los estudiantes.</td>
-</tr>
-<tr>
-    <td>Usuario_ID_Usuario</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Clave que relaciona el registro del estudiante con la informacion general almacenada en la tabla Usuario.</td>
-</tr>
-<table id='Estudiante_curso'>
-<caption>Estudiante_curso</caption>
-<tr><td colspan='11'></td></tr>
-<tr>
-    <th>Column name</th>
-    <th>DataType</th>
-    <th><abbr title='Primary Key'>PK</abbr></th>
-    <th><abbr title='Not Null'>NN</abbr></th>
-    <th><abbr title='Unique'>UQ</abbr></th>
-    <th><abbr title='Binary'>BIN</abbr></th>
-    <th><abbr title='Unsigned'>UN</abbr></th>
-    <th><abbr title='Zero Fill'>ZF</abbr></th>
-    <th><abbr title='Auto Increment'>AI</abbr></th>
-    <th>Default</th>
-    <th>Comment</th>
-</tr>
-<tr>
-    <td>Estudiante_ID_Estudiante</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Identifica al estudiante que se encuentra relacionado o inscrito en un curso determinado. Este campo permite conectar la informacion del estudiante con la tabla Estudiante.</td>
-</tr>
-<tr>
-    <td>Curso_Id_curso</td>
-    <td>INT</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Identifica el curso al que pertenece o en el que se encuentra inscrito el estudiante. Este campo establece la relacion con la tabla Curso.</td>
-</tr>
-<table id='Mensaje'>
-<caption>Mensaje</caption>
+<table id='Mensajes'>
+<caption>Mensajes</caption>
 <tr><td colspan='11'></td></tr>
 <tr>
     <th>Column name</th>
@@ -732,75 +608,62 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada mensaje enviado dentro del sistema. Permite diferenciar y consultar cada comunicacion registrada.</td>
+    <td>Identificador unico que permite diferenciar cada mensaje enviado dentro de la plataforma.</td>
 </tr>
 <tr>
     <td>contenido</td>
     <td>TEXT(255)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena el texto o contenido principal subido por el usuario en el mensaje.</td>
+    <td>Almacena el texto o informacion que contiene el mensaje enviado entre usuarios.</td>
 </tr>
 <tr>
     <td>Asunto</td>
     <td>VARCHAR(100)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Guarda un titulo o resumen breve que permite identificar el tema principal del mensaje antes de leer su contenido completo.</td>
+    <td>Contiene el titulo o tema principal que permite identificar el proposito del mensaje.</td>
 </tr>
 <tr>
     <td>fecha_envio</td>
-    <td>DATE</td>
+    <td>TIMESTAMP(1)</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td class='attr'>&nbsp;</td>
-    <td></td>
-    <td>Registra la fecha en la que el mensaje fue enviado por el remitente.</td>
-</tr>
-<tr>
-    <td>Hora_envio</td>
-    <td>TIME</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena la hora exacta en la que se realizo el envio del mensaje.</td>
+    <td>	Registra la fecha y hora en la que se realizo el envio del mensaje.</td>
 </tr>
 <tr>
     <td>Estado_lectura</td>
     <td>TINYINT</td>
     <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Indica si el mensaje ha sido leido o no por el usuario destinatario. Esto permite llevar un control del estado de cada comunicacion.</td>
+    <td>Indica si el mensaje ya fue leido o todavia se encuentra pendiente de lectura.</td>
 </tr>
 <tr>
-    <td>Remitente_ID_Usuario</td>
+    <td>id_Remitente</td>
     <td>INT(11)</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -810,11 +673,11 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al usuario que escribe y envia el mensaje dentro del sistema.</td>
+    <td>Identifica al usuario que envia el mensaje dentro de la plataforma.</td>
 </tr>
 <tr>
-    <td>Destinatario_ID_Usuario</td>
-    <td>INT(11)</td>
+    <td>id_Destinatario</td>
+    <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
     <td>&nbsp;</td>
@@ -823,10 +686,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identifica al usuario que recibe el mensaje enviado y permite dirigir la comunicacion a una persona especifica.</td>
+    <td>Identifica al usuario que recibe el mensaje enviado.</td>
 </tr>
-<table id='Profesor'>
-<caption>Profesor</caption>
+<table id='Publicaciones'>
+<caption>Publicaciones</caption>
 <tr><td colspan='11'></td></tr>
 <tr>
     <th>Column name</th>
@@ -842,20 +705,85 @@
     <th>Comment</th>
 </tr>
 <tr>
-    <td>ID_Profesor</td>
-    <td>INT(11)</td>
+    <td>id_Publicaciones</td>
+    <td>INT</td>
     <td>&#10004;</td>
-    <td>&nbsp;</td>
+    <td>&#10004;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada profesor registrado en el sistema. Se utiliza para diferenciar a cada profesor y relacionarlo con los cursos</td>
+    <td>Identificador unico que permite diferenciar cada publicacion registrada en la plataforma.</td>
 </tr>
 <tr>
-    <td>Usuario_ID_Usuario</td>
+    <td>Titulo</td>
+    <td>VARCHAR(100)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Almacena el titulo principal que permite identificar el contenido de la publicacion.</td>
+</tr>
+<tr>
+    <td>Contenido</td>
+    <td>TEXT(100)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Contiene el texto o informacion que se desea compartir con los usuarios del sistema.</td>
+</tr>
+<tr>
+    <td>Imagen</td>
+    <td>VARCHAR(255)</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Almacena la ruta o ubicacion de la imagen asociada al contenido de la publicacion.</td>
+</tr>
+<tr>
+    <td>Fecha_creacion</td>
+    <td>DATETIME(1)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Registra la fecha y hora en la que se creo la publicacion dentro de la plataforma.</td>
+</tr>
+<tr>
+    <td>estado</td>
+    <td>TINYINT</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Indica si la publicacion se encuentra activa o inactiva y disponible para su visualizacion.</td>
+</tr>
+<tr>
+    <td>id_Usuario</td>
     <td>INT(11)</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -865,7 +793,195 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>relaciona al profesor con su informacion personal almacenada en la tabla Usuario. De esta forma, los datos personales no necesitan repetirse en ambas tablas.</td>
+    <td>Identifica al usuario responsable de crear y compartir la publicación.</td>
+</tr>
+<table id='Roles'>
+<caption>Roles</caption>
+<tr><td colspan='11'></td></tr>
+<tr>
+    <th>Column name</th>
+    <th>DataType</th>
+    <th><abbr title='Primary Key'>PK</abbr></th>
+    <th><abbr title='Not Null'>NN</abbr></th>
+    <th><abbr title='Unique'>UQ</abbr></th>
+    <th><abbr title='Binary'>BIN</abbr></th>
+    <th><abbr title='Unsigned'>UN</abbr></th>
+    <th><abbr title='Zero Fill'>ZF</abbr></th>
+    <th><abbr title='Auto Increment'>AI</abbr></th>
+    <th>Default</th>
+    <th>Comment</th>
+</tr>
+<tr>
+    <td>id_Rol</td>
+    <td>INT</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identificador unico que permite diferenciar los roles registrados en el sistema.</td>
+</tr>
+<tr>
+    <td>Nombre_rol</td>
+    <td>VARCHAR(45)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Contiene el nombre del rol asignado, como administrador, docente o estudiante.</td>
+</tr>
+<tr>
+    <td>descripcion</td>
+    <td>VARCHAR(155)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Explica las funciones y responsabilidades correspondientes a cada rol dentro de la plataforma.</td>
+</tr>
+<table id='Tareas'>
+<caption>Tareas</caption>
+<tr><td colspan='11'></td></tr>
+<tr>
+    <th>Column name</th>
+    <th>DataType</th>
+    <th><abbr title='Primary Key'>PK</abbr></th>
+    <th><abbr title='Not Null'>NN</abbr></th>
+    <th><abbr title='Unique'>UQ</abbr></th>
+    <th><abbr title='Binary'>BIN</abbr></th>
+    <th><abbr title='Unsigned'>UN</abbr></th>
+    <th><abbr title='Zero Fill'>ZF</abbr></th>
+    <th><abbr title='Auto Increment'>AI</abbr></th>
+    <th>Default</th>
+    <th>Comment</th>
+</tr>
+<tr>
+    <td>id_Tareas</td>
+    <td>INT</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identificador unico que permite reconocer cada tarea registrada en el sistema.</td>
+</tr>
+<tr>
+    <td>Titulo</td>
+    <td>VARCHAR(45)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Almacena el nombre que permite identificar la actividad academica asignada.</td>
+</tr>
+<tr>
+    <td>Descripcion</td>
+    <td>TEXT(100)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Contiene las instrucciones y detalles necesarios para que los estudiantes comprendan la actividad.</td>
+</tr>
+<tr>
+    <td>Fecha_publicacion</td>
+    <td>DATE</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Registra la fecha en la que la tarea queda disponible para los estudiantes.</td>
+</tr>
+<tr>
+    <td>Fecha_entrega</td>
+    <td>TIMESTAMP(1)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Indica la fecha y hora limite establecida para realizar y entregar la actividad.</td>
+</tr>
+<tr>
+    <td>Puntos</td>
+    <td>DECIMAL(5,2)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>	Almacena el valor maximo de puntos que puede obtener un estudiante al completar la tarea.</td>
+</tr>
+<tr>
+    <td>Estado</td>
+    <td>TINYINT</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>	Indica la situacion de la tarea, permitiendo identificar si se encuentra activa o inactiva.</td>
+</tr>
+<tr>
+    <td>id_Asignaciones</td>
+    <td>INT</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identifica la asignacion relacionada con la tarea y permite asociarla al curso correspondiente.</td>
+</tr>
+<tr>
+    <td>id_docente</td>
+    <td>INT(11)</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Identifica al docente responsable de crear y administrar la actividad academica.</td>
 </tr>
 <table id='Usuario'>
 <caption>Usuario</caption>
@@ -884,7 +1000,7 @@
     <th>Comment</th>
 </tr>
 <tr>
-    <td>ID_Usuario</td>
+    <td>id_Usuario</td>
     <td>INT(11)</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
@@ -894,10 +1010,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada usuario registrado en el sistema. Este campo permite diferenciar a cada persona</td>
+    <td>Identificador unico asignado a cada usuario para diferenciarlo dentro de la plataforma.</td>
 </tr>
 <tr>
-    <td>Nombre</td>
+    <td>Nombre1</td>
     <td>VARCHAR(45)</td>
     <td>&nbsp;</td>
     <td>&#10004;</td>
@@ -907,7 +1023,20 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena el nombre o nombres del usuario. Esta informacion permite identificar a la persona dentro del sistema</td>
+    <td>Almacena el primer nombre de la persona registrada en el sistema.</td>
+</tr>
+<tr>
+    <td>Nombre2</td>
+    <td>VARCHAR(45)</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>	Registra el segundo nombre del usuario, en caso de que lo tenga.</td>
 </tr>
 <tr>
     <td>Apellido 1</td>
@@ -920,10 +1049,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Guarda el primer apellido del usuario como parte de su informacion personal y permite identificarlo correctamente dentro del sistema.</td>
+    <td>Contiene el primer apellido del usuario para completar su informacion personal.</td>
 </tr>
 <tr>
-    <td>Apellido 2</td>
+    <td>Apellido2</td>
     <td>VARCHAR(45)</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
@@ -933,10 +1062,10 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena el segundo apellido del usuario, en caso de que lo tenga, para completar su informacion de identificacion personal.</td>
+    <td>Almacena el segundo apellido del usuario, si corresponde.</td>
 </tr>
 <tr>
-    <td>Documento</td>
+    <td>Tipo_Documento</td>
     <td>VARCHAR(20)</td>
     <td>&nbsp;</td>
     <td>&#10004;</td>
@@ -946,7 +1075,20 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Guarda el numero de documento de identidad del usuario. Puede ser utilizado para identificar de manera mas precisa a cada persona registrada.</td>
+    <td>Indica el tipo de documento de identidad utilizado por el usuario para registrarse.</td>
+</tr>
+<tr>
+    <td>Num_Documento</td>
+    <td>VARCHAR(45)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Contiene el numero del documento de identidad que permite identificar al usuario.</td>
 </tr>
 <tr>
     <td>Correo</td>
@@ -959,7 +1101,20 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Almacena la direccion de correo electronico del usuario, la cual puede utilizarse para identificar su cuenta, comunicarse con el o realizar procesos de recuperacion y verificacion.</td>
+    <td>Almacena la direccion de correo electronico principal utilizada por el usuario para comunicarse o acceder a la plataforma.</td>
+</tr>
+<tr>
+    <td>Correo_Recuperacion</td>
+    <td>VARCHAR(100)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Registra un correo electronico alternativo que puede utilizarse para recuperar el acceso a la contraseña en caso de perderla.</td>
 </tr>
 <tr>
     <td>Contraseña</td>
@@ -972,11 +1127,11 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Guarda la informacion de seguridad utilizada por el usuario para acceder a su cuenta dentro del sistema.</td>
+    <td>Almacena la credencial necesaria para autenticar al usuario al ingresar al sistema.</td>
 </tr>
 <tr>
-    <td>Codigo_registro</td>
-    <td>INT</td>
+    <td>Telefono</td>
+    <td>VARCHAR(45)</td>
     <td>&nbsp;</td>
     <td>&#10004;</td>
     <td>&nbsp;</td>
@@ -985,10 +1140,23 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>	Almacena un codigo relacionado con el proceso de registro o verificacion de la cuenta del usuario.</td>
+    <td>	Contiene el numero telefonico del usuario para facilitar la comunicacion y el contacto.</td>
 </tr>
 <tr>
-    <td>Activo</td>
+    <td>Direccion</td>
+    <td>VARCHAR(45)</td>
+    <td>&nbsp;</td>
+    <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
+    <td></td>
+    <td>Registra la direccion de residencia del usuario como parte de su informacion personal.</td>
+</tr>
+<tr>
+    <td>Estado</td>
     <td>TINYINT</td>
     <td>&nbsp;</td>
     <td>&#10004;</td>
@@ -998,40 +1166,24 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Indica el estado actual de la cuenta del usuario, ademas permite determinar si el usuario puede acceder y utilizar las funciones del sistema.</td>
-</tr>
-<table id='administrador'>
-<caption>administrador</caption>
-<tr><td colspan='11'></td></tr>
-<tr>
-    <th>Column name</th>
-    <th>DataType</th>
-    <th><abbr title='Primary Key'>PK</abbr></th>
-    <th><abbr title='Not Null'>NN</abbr></th>
-    <th><abbr title='Unique'>UQ</abbr></th>
-    <th><abbr title='Binary'>BIN</abbr></th>
-    <th><abbr title='Unsigned'>UN</abbr></th>
-    <th><abbr title='Zero Fill'>ZF</abbr></th>
-    <th><abbr title='Auto Increment'>AI</abbr></th>
-    <th>Default</th>
-    <th>Comment</th>
+    <td>Indica si la cuenta del usuario se encuentra activa o inactiva dentro de la plataforma.</td>
 </tr>
 <tr>
-    <td>ID_Administrador</td>
-    <td>INT(11)</td>
-    <td>&#10004;</td>
-    <td>&#10004;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
+    <td>Fecha_de_registro</td>
+    <td>DATE</td>
     <td>&nbsp;</td>
     <td>&#10004;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Identificador unico asignado a cada administrador del sistema. Permite diferenciar a los usuarios que cuentan con funciones administrativas.</td>
+    <td>Almacena la fecha en la que se creo el registro del usuario en el sistema.</td>
 </tr>
 <tr>
-    <td>Usuario_ID_Usuario</td>
-    <td>INT(11)</td>
+    <td>id_Rol</td>
+    <td>INT</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
     <td>&nbsp;</td>
@@ -1040,7 +1192,7 @@
     <td>&nbsp;</td>
     <td class='attr'>&nbsp;</td>
     <td></td>
-    <td>Relaciona el registro del administrador con los datos generales de su cuenta almacenados en la tabla Usuario.</td>
+    <td>	Identifica el rol asignado al usuario y permite establecer su relacion con la tabla Roles.</td>
 </tr>
 </table>
 </body>
